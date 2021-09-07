@@ -7,3 +7,5 @@ Our overall goal and requirements for this project is for the email to be able t
 
 In the short term, we will discuss about the configuration and system to be used as well as some roles and goals that we want to accomplish. 
 A plan will be created in a later time...
+
+Other Goals - 
