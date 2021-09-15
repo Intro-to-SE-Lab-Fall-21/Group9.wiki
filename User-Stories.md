@@ -1,11 +1,42 @@
-Initial Goals: Sprint 1   
+# User Story 1
 
-9/8/2021
+Goal: The users are able to login to their account to access their emails.
 
-Our overall goal and requirements for this project is for the email to be able to ...
-1. A user should be able to login into his account to access his emails as well as send attachments (image, files, etc).
-2. A user should be able to compose, edit and send an email to other users.
-3. A user should be able to search and forward emails to other users.
+Risk: High
 
-In the short term, we will discuss about the configuration and system to be used as well as some roles and goals that we want to accomplish. 
-A SRS will be updated and uploaded to GitHub that contains more details.
+Priority: High
+
+There is a need to create a way for users to login to access their email. This will require a couple of things such as a way to enter the information in, a database to store and compare the information entered, and then give access to the emails.
+
+
+# User Story 2
+
+Goal: The users are able to compose, edit, and send emails to any user.
+
+Risk: Low
+
+Priority: High
+
+After a user logs in , they should be able to compose, edit, and send emails to any person. A variable for holding the recipient, a place to store the information/content, and a way for the email to send and arrive at the user will be required.
+
+
+# User Story 3
+
+Goal: The users are able to search among their email and forward emails to any user.
+
+Risk: Low
+
+Priority: Medium
+
+After a couple of uses, the email will be full and might require searching to find the required email. The search should be able to find the required email upon typing key words. The user might then want to send the already typed email to someone which will require a way for it to send to another user.
+
+
+# User Story 4
+
+Goal: The users should be to send emails along with attachments (images, files, etc)
+
+Risk: Low
+
+Priority: Low
+
+Users might have an important document to send to other. The email should be able to hold an address to the attachment or send the attachment itself to the recipient.
