@@ -6,6 +6,8 @@ Risk: High
 
 Priority: High
 
+Points: 8
+
 There is a need to create a way for users to login to access their email. This will require a couple of things such as a way to enter the information in, a database to store and compare the information entered, and then give access to the emails.
 
 
@@ -16,6 +18,7 @@ Goal: The users are able to compose, edit, and send emails to any user.
 Risk: Low
 
 Priority: High
+Points: 7
 
 After a user logs in , they should be able to compose, edit, and send emails to any person. A variable for holding the recipient, a place to store the information/content, and a way for the email to send and arrive at the user will be required.
 
@@ -28,6 +31,8 @@ Risk: Low
 
 Priority: Medium
 
+Points: 4
+
 After a couple of uses, the email will be full and might require searching to find the required email. The search should be able to find the required email upon typing key words. The user might then want to send the already typed email to someone which will require a way for it to send to another user.
 
 
@@ -38,5 +43,7 @@ Goal: The users should be to send emails along with attachments (images, files, 
 Risk: Low
 
 Priority: Low
+
+Points: 2
 
 Users might have an important document to send to other. The email should be able to hold an address to the attachment or send the attachment itself to the recipient.
