@@ -1,4 +1,4 @@
-# User Story 1
+# User Story 1: Login
 
 Goal: The users are able to login to their account to access their emails.
 
@@ -8,24 +8,34 @@ Priority: High
 
 Points: 8
 
-There is a need to create a way for users to login to access their email. This will require a couple of things such as a way to enter the information in, a database to store and compare the information entered, and then give access to the emails.
+Description: There is a need to create a way for users to login to access their email. This will require a couple of things such as a way to enter the information in, a database to store and compare the information entered, and then give access to the emails.
 
+Task Breakdown
+1. A user database (1/2) storing all user information (username and password) will be created
+2. Program will request user information corresponding to their email.
+3. Program will match the information in the user database
+4. Program will grant access to the users, the emails
 
-# User Story 2
+# User Story 2: Email Creation
 
-Goal: The users are able to compose, edit, and send emails to any user.
+Goal: The users are able to compose, edit, and send emails to any user
 
 Risk: Low
 
 Priority: High
 Points: 7
 
-After a user logs in , they should be able to compose, edit, and send emails to any person. A variable for holding the recipient, a place to store the information/content, and a way for the email to send and arrive at the user will be required.
+Description: After a user logs in , they should be able to compose, edit, and send emails to any person. A variable for holding the recipient, a place to store the information/content, and a way for the email to send and arrive at the user will be required.
 
+Task Breakdown
+1. A email database for storing emails will be created for each user
+2. User will select a prompt to create an email
+3. Program will ask for 2 things: who to send it and what to send (content)
+4. Program will send once pressed and search for the recipient
 
-# User Story 3
+# User Story 3: Search and Forward
 
-Goal: The users are able to search among their email and forward emails to any user.
+Goal: The users are able to search among their email and forward emails to any user
 
 Risk: Low
 
@@ -33,10 +43,14 @@ Priority: Medium
 
 Points: 4
 
-After a couple of uses, the email will be full and might require searching to find the required email. The search should be able to find the required email upon typing key words. The user might then want to send the already typed email to someone which will require a way for it to send to another user.
+Description: After a couple of uses, the email will be full and might require searching to find the required email. The search should be able to find the required email upon typing key words. The user might then want to send the already typed email to someone which will require a way for it to send to another user.
 
+Task Breakdown
+1. User will enter a keyword into a search bar
+2. Program searches for the keywords (in the content, title, or recipient)
+3. Users are given the option to forward to another user (to do so, enter the person who they'll be sending it too)
 
-# User Story 4
+# User Story 4: Attachments
 
 Goal: The users should be to send emails along with attachments (images, files, etc)
 
@@ -46,9 +60,14 @@ Priority: Low
 
 Points: 3
 
-Users might have an important document to send to other. The email should be able to hold an address to the attachment or send the attachment itself to the recipient.
+Description: Users might have an important document to send to other. The email should be able to hold an address to the attachment or send the attachment itself to the recipient.
 
-# User Story 5
+Task Breakdown:
+1. User will click a button asking what to send
+2. User will navigate and select the attachment through file explorer
+3. Program will attach the attachment to the email to be sent along with the content/email
+
+# User Story 5: Interface
 
 Goal: The interface should be easy to read and nice to view.
 
@@ -56,6 +75,10 @@ Risk: Low
 
 Priority: low
 
-Points: 1.5
+Points: 1
 
-When viewed, users should find the interface accessible or easy to view. It should help with navigation and not interfere with the user experience.
+Description: When viewed, users should find the interface accessible or easy to view. It should help with navigation and not interfere with the user experience.
+
+Task Breakdown
+1. Designer will design and add interesting images to 'beautify' the program and attract attention.
+2. Designer will go through and inspect the design along with others. 
