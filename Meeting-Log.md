@@ -16,7 +16,7 @@ We got some clarification on a couple of things like the user stories and have m
 
 Duration: 30 minutes
 
-We went over our progress; a class diagram has been added onto GitHub. A CI, Travis CI, is currently in the works to be integrated; A .yml file will have to be added on a later date (more research required). Some issues with setup were experienced, Issue #9. We are currently working on the sequence diagram (UML diagram). We are currently continuing to work on the program (User story 1: Login). A link has also been added to the end of this meeting to help us use Travis CI. We have also reviewed some of the requirements that need to be fulfilled. Current plan: continue work on setup and coding with the split work.
+We went over our progress; a class diagram has been added onto GitHub and is waiting to be reviewed. A CI, Travis CI, is currently in the works to be integrated; A .yml file will have to be added on a later date (more research required). Some issues with setup were experienced and resolved, Django installation, Issue #9 as well as consistency in our files, which was reviewed in a pull request. We are currently working on the sequence diagram (UML diagram).  A link has also been added to the end of this meeting to help us use Travis CI. We have also reviewed some of the requirements that need to be fulfilled. We are currently continuing to work on the program (User story 1: Login). Current future plan: continue work on setup and coding with the split work.
 
 https://app.travis-ci.com/getting_started
 
