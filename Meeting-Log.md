@@ -11,3 +11,10 @@ For our first meeting, we looked over the GitHub readme.md file and decided on t
 Duration: 30 minutes
 
 We got some clarification on a couple of things like the user stories and have made some changes. We made some updates the user stories and decided to use Django for our website and have yet to decide on a CI (we are thinking of using Travis CI) to test the code. While we were setting up our systems and installing the necessary programs, we decided on our current goals. Our goal currently is to work on the login system before everything else. Afterwards, we will look at composing, editing, and sending emails to other users. The other features like searching and forward or attaching attachments will be worked on in sprint 3 or after these two features have been completed.
+
+# Meeting 3
+
+Duration: 30 minutes
+
+We went over our progress; a class diagram has been added onto GitHub. A CI, Travis CI, is currently in the works to be integrated; A .yml file will have to be added on a later date (more research required). We are currently working on the sequence diagram (UML diagram). We are currently continuing to work on the program (User story 1: Login). A link has also been added to the end of this meeting to help us use Travis CI. We have also reviewed some of the requirements that need to be fulfilled. Current plan: continue work on setup and coding.
+https://app.travis-ci.com/getting_started
