@@ -44,6 +44,16 @@ Risk: Low
 
 Priority: Low
 
-Points: 2
+Points: 3
 
 Users might have an important document to send to other. The email should be able to hold an address to the attachment or send the attachment itself to the recipient.
+
+# User Story 5
+
+Goal: The interface should be easy to read and nice to view.
+
+Risk: Low
+
+Priority: low
+
+Points: 1.5
