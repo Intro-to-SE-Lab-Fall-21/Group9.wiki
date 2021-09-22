@@ -57,3 +57,5 @@ Risk: Low
 Priority: low
 
 Points: 1.5
+
+When viewed, users should find the interface accessible or easy to view. It should help with navigation and not interfere with the user experience.
