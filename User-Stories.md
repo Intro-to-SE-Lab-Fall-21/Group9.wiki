@@ -11,7 +11,7 @@ Points: 8
 Description: There is a need to create a way for users to login to access their email. This will require a couple of things such as a way to enter the information in, a database to store and compare the information entered, and then give access to the emails.
 
 Task Breakdown
-1. A user database (1 or 2) storing all user information (username and password) will be created
+1. A user database (1 or 2 if passwords are stored seperately) storing all user information (username and password) will be created
 2. Program will request user information corresponding to their email.
 3. Program will match the information in the user database
 4. Program will grant access to the users, the emails
