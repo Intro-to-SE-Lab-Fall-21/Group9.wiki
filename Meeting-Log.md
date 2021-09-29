@@ -20,3 +20,10 @@ We went over our progress; a class diagram has been added onto GitHub and is wai
 
 https://app.travis-ci.com/getting_started
 
+# Meeting 4
+
+Duration: 30 minutes
+
+We discussed the progress that has been made. There was an issue, CI integration is waiting on approval (#12), and that issue has been granted permission and a .yml file will be added later today. We discuss the documents that were added and how they'll affect the system. We will have finished feature 1, Login, and started working on the second feature afterwards. The plan is to get what we have published and reconvene next week to discus Sprint 3 (which has already been done in Issues).
+
+https://docs.travis-ci.com/user/tutorial/
