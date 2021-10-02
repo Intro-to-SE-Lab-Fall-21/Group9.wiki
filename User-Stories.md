@@ -82,3 +82,19 @@ Description: When viewed, users should find the interface accessible or easy to 
 Task Breakdown
 1. Designer will design and add interesting images to 'beautify' the program and attract attention.
 2. Designer will go through and inspect the design along with others. 
+
+# User Story 6: Admin Privilege's
+
+Goal: Admins can help and access other people's email to assist them..
+
+Risk: High
+
+Priority: Medium
+
+Points: 6
+
+Description: Admins should be able to access and help user's by gaining access to their account. This will allow them to view problems, scan documents, and even help login issues.
+
+Task Breakdown
+1. Designer will add a class of people called Admin.
+2. Admin class will be designed and granted methods and commands such that they can help users.
