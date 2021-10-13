@@ -27,3 +27,10 @@ Duration: 30 minutes
 We discussed the progress that has been made. There was an issue, CI integration is waiting on approval (#12), and that issue has been granted permission and a .yml file will be added later today. We discuss the documents that were added and how they'll affect the system. We will have finished feature 1, Login, and started working on the second feature afterwards. The plan is to get what we have published and reconvene next week to discus Sprint 3 (which has already been done in Issues).
 
 https://docs.travis-ci.com/user/tutorial/
+
+# Meeting 5
+
+Duration: 1 hour
+
+There was a short break that interrupted workflow. We decided to discuss what needed to be completed. Several wiki pages/articles have been created in responds to request and the rubric; Testcases and Outcomes and Class Diagrams. We have agreed upon a course of action. dz183 will work on the test plan template while we will split the coding among us to be finish by next Friday, Oct 22. dz183 will also work on the test file. A new milestone in Issues will be created to outline our goals and issues that we will work on then. We have also discuss improvements we could make like adding more details and and thinking of ways to reference other problems.
+
