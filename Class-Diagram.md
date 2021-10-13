@@ -1,0 +1,1 @@
+At the time of this writing, Oct 13, no changes have been made to the class diagram due to changes in the implementation.
