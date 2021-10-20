@@ -28,9 +28,14 @@ We discussed the progress that has been made. There was an issue, CI integration
 
 https://docs.travis-ci.com/user/tutorial/
 
-# Meeting 5
+# Meeting 5 Sprint 3
 
 Duration: 1 hour
 
-There was a short break that interrupted workflow. We decided to discuss what needed to be completed. Several wiki pages/articles have been created in responds to request and the rubric; Testcases and Outcomes and Class Diagrams. We have agreed upon a course of action. dz183 will work on the test plan template while we will split the coding among us to be finish by next Friday, Oct 22. dz183 will also work on the test file. A new milestone in Issues will be created to outline our goals and issues that we will work on then. We have also discuss improvements we could make like adding more details and and thinking of ways to reference other problems.
+There was a short break that interrupted workflow. We decided to discuss what needed to be completed. Several wiki pages/articles have been created in responds to request and the rubric; Testcases and Outcomes and Class Diagrams. We have agreed upon a course of action. dz183 will work on the test plan template while we will split the coding among us to be finish by next Friday, Oct 22. dz183 will also work on the test file. A new milestone along with our current task have been or will be created in Issues to outline our goals and issues that we will work on then. We have also discuss improvements we could make like adding more details and and thinking of ways to reference other problems.
 
+# Meeting 6 Final Sprint 3 Meeting
+
+Duration: 30 minutes
+
+We talked today about the progress. We are a little behind with us needing to finish by today because we have to showcase our features to the TA. None of the features are working consistently I believe. Afterwards, I discussed some things like the Test Plan Document and the actual test file which I explained in issue 25 (Test File). I asked the TA and from my understanding, we will need to create a test file starting with test_... and put it in the same directory (main) as the project. It will use unittest (from python) and will be handled with Django. I was given some sites and videos to based the file off. 
