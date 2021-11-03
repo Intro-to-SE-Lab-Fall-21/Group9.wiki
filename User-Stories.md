@@ -98,3 +98,36 @@ Description: Admins should be able to access and help user's by gaining access t
 Task Breakdown
 1. Designer will add a class of people called Admin.
 2. Admin class will be designed and granted methods and commands such that they can help users.
+
+# User Story 7: Favoriting emails
+
+Goal: Users can favorite and track emails.
+
+Risk: Low
+
+Priority: Low
+
+Points: 1
+
+Description: Users will be able to press a button that will allow them to keep track of them email, whether it be in a separate folder or way.
+
+Task Breakdown
+1. Designer will add a folder to hold the favorited emails along with a button for the user to click on.
+2. Upon being clicked by the user, the system will add the email to the folder.
+3. User will be able to click on the folder to view favorited emails.
+
+# User Story 8: Deleting emails
+
+Goal: Users should be able to delete/remove emails from their email.
+
+Risk: Low
+
+Priority: Medium
+
+Points: 4
+
+Description: Users should be able to delete/remove emails from their email for reasons such as preventing it from clustering or making navigation simpler.
+
+Task Breakdown
+1. Designer will add a prompt/button for users to click on.
+2. Upon being clicked, the system will remove the email from the file/email system.
