@@ -45,3 +45,9 @@ We talked today about the progress. We are a little behind with us needing to fi
 Duration: 30 minutes
 
 In today's meeting, we discussed the plan from last week. Our current goal is to add two new features: favoriting and deleting emails. This will be accomplished by Nov 19. Along with that, we will continue working on our test files/cases. The previous one failed and we were instructed to test locally instead. We also talked about undone pull request and issues.
+
+# Meeting 8 Sprint 4 Final
+
+Duration: 40 minutes
+
+In the last meeting, we had plan to finish the two features. We are currently putting the finishing touches while also working on the test cases. This will wrap up development of the email project. Overall, we're happy with the way it has come out, though we wish there were some changes and modifications that could have been done. 
